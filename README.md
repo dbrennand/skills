@@ -8,6 +8,7 @@ A repository of reusable agent skills for AI coding assistants.
 | --- | --- |
 | [conventional-commit](conventional-commit/) | Commit messages in Conventional Commits 1.0.0 format |
 | [deep-pr-review](deep-pr-review/) | Perform rigorous GitHub pull request code reviews with actionable inline comments |
+| [pr-body](pr-body/) | Draft clear, reviewer-friendly GitHub pull request bodies in Markdown |
 
 ## Quick Start
 

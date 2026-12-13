@@ -4,10 +4,11 @@ This repository is a collection of reusable skills for AI coding agents. Each sk
 
 ## Available Skills
 
-| Directory              | Description                                                                       |
-|------------------------|-----------------------------------------------------------------------------------|
-| `conventional-commit/` | Write commit messages in Conventional Commits 1.0.0 format                        |
-| `deep-pr-review/`      | Perform rigorous GitHub pull request code reviews with actionable inline comments |
+| Directory              | Description                                                                        |
+| ---------------------- | ---------------------------------------------------------------------------------- |
+| `conventional-commit/` | Write commit messages in Conventional Commits 1.0.0 format                         |
+| `deep-pr-review/`      | Perform rigorous GitHub pull request code reviews with actionable inline comments  |
+| `pr-body/`             | Draft clear, reviewer-friendly GitHub pull request bodies in Markdown              |
 
 ## Setup
 
@@ -20,6 +21,7 @@ cd skills
 
 ```bash
 hermes skills install https://raw.githubusercontent.com/dbrennand/skills/main/conventional-commit/SKILL.md
+hermes skills install https://raw.githubusercontent.com/dbrennand/skills/main/pr-body/SKILL.md
 ```
 
 ### Codex
@@ -28,6 +30,7 @@ Inside a Codex session, use the `$skill-installer` tool with the GitHub director
 
 ```text
 $skill-installer install https://github.com/dbrennand/skills/tree/main/conventional-commit
+$skill-installer install https://github.com/dbrennand/skills/tree/main/pr-body
 ```
 
 The skill will be available on your next turn.
@@ -37,6 +40,7 @@ The skill will be available on your next turn.
 ```bash
 # Symlink skills into ~/.claude/skills/ to make them available across all projects
 ln -s "$(pwd)/conventional-commit" ~/.claude/skills/conventional-commit
+ln -s "$(pwd)/pr-body" ~/.claude/skills/pr-body
 ln -s "$(pwd)/hugo-tailscale-preview" ~/.claude/skills/hugo-tailscale-preview
 ln -s "$(pwd)/obsidian-headless-sync" ~/.claude/skills/obsidian-headless-sync
 ```
